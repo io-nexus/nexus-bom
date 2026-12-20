@@ -1,0 +1,46 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>nexus.io</groupId>
+  <artifactId>nexus-bom</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+  <description>Compatible nexus.io library versions; importing this BOM adds no runtime dependencies.</description>
+  <properties>
+    <tio-boot.version>2.1.9</tio-boot.version>
+    <tio-cloud.version>1.0.0</tio-cloud.version>
+    <extensions.version>1.0.0</extensions.version>
+  </properties>
+  <dependencyManagement>
+    <dependencies>
+      <dependency><groupId>nexus.io</groupId><artifactId>aio-socket</artifactId><version>1.0.8</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>jfinal-aop</artifactId><version>1.4.0</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>hotswap-classloader</artifactId><version>1.2.9</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>java-model</artifactId><version>1.2.8</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>java-db</artifactId><version>1.6.3</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>java-openai</artifactId><version>1.3.9</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>api-table</artifactId><version>1.6.2</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-utils</artifactId><version>${tio-boot.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-core</artifactId><version>${tio-boot.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-http-common</artifactId><version>${tio-boot.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-http-server</artifactId><version>${tio-boot.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-websocket-common</artifactId><version>${tio-boot.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-websocket-client</artifactId><version>${tio-boot.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-websocket-server</artifactId><version>${tio-boot.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-boot</artifactId><version>${tio-boot.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-cloud-commons</artifactId><version>${tio-cloud.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-cloud-nacos</artifactId><version>${tio-cloud.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-cloud-gateway</artifactId><version>${tio-cloud.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-cloud-rpc</artifactId><version>${tio-cloud.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-boot-db</artifactId><version>${extensions.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-boot-redis</artifactId><version>${extensions.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-boot-websocket-redis</artifactId><version>${extensions.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-boot-sms</artifactId><version>${extensions.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-boot-mail</artifactId><version>${extensions.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-boot-template</artifactId><version>${extensions.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-boot-oauth</artifactId><version>${extensions.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-boot-storage</artifactId><version>${extensions.version}</version></dependency>
+      <dependency><groupId>nexus.io</groupId><artifactId>tio-boot-generator</artifactId><version>1.0.0</version></dependency>
+    </dependencies>
+  </dependencyManagement>
+</project>
